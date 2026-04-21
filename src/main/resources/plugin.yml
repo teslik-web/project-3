@@ -1,0 +1,28 @@
+name: MazeRunner
+version: 1.0.0
+main: ru.mazerunner.plugin.MazeRunnerPlugin
+api-version: 1.16
+description: "Бегущий в лабиринте - приключенческий плагин"
+authors: [MazeRunner]
+
+commands:
+  mazesetup:
+    description: Вручную установить точку лабиринта
+    usage: /mazesetup <точка>
+    permission: mazerunner.setup
+  mazereset:
+    description: Сбросить состояние игрока
+    usage: /mazereset [игрок]
+    permission: mazerunner.admin
+  mazegenerate:
+    description: Перегенерировать весь мир лабиринта
+    usage: /mazegenerate
+    permission: mazerunner.setup
+
+permissions:
+  mazerunner.setup:
+    description: Настройка лабиринта
+    default: op
+  mazerunner.admin:
+    description: Администрирование
+    default: op

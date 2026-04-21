@@ -1,0 +1,10 @@
+
+world-generated: false
+
+points: {}
+
+trap-chance: 100
+
+cave-teleport-delay: 40
+
+diamond-rain-duration: 10
